@@ -801,16 +801,16 @@ html, body {
 }
 .uzm-brand-title {
   display: block !important;
-  font-size: 16px !important;
+  font-size: 22px !important;
   font-weight: 800 !important;
-  letter-spacing: 0.03em !important;
+  letter-spacing: 0.02em !important;
   color: #333333 !important;
 }
 .uzm-brand-sub {
   display: block !important;
-  font-size: 9.5px !important;
+  font-size: 10.5px !important;
   font-weight: 700 !important;
-  letter-spacing: 0.08em !important;
+  letter-spacing: 0.06em !important;
   color: #38B2E6 !important;
 }
 .uzm-nav {
@@ -3409,10 +3409,10 @@ details.uzm-doc-acc[open] > summary .uzm-acc-pulse-btn {
     text-decoration: none;
     color: #0F172A;
     font-weight: 800;
-    font-size: 16px;
+    font-size: 20px;
   }
   .uzm-mobile-drawer-logo {
-    height: 32px;
+    height: 36px;
     width: auto;
     object-fit: contain;
   }
@@ -3543,7 +3543,7 @@ html, body {
     display: none !important;
   }
   .uzm-brand-title {
-    font-size: 16px !important;
+    font-size: 20px !important;
     white-space: nowrap !important;
   }
   .uzm-mobile-bar-right {

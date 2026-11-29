@@ -1227,7 +1227,7 @@
       return {
         pdfBrochure: "/assets/uzm-pmma-brosur-2026.pdf",
         pdfSpec: "/assets/uzm-pmma-brosur-2026.pdf",
-        pdfSinter: "/assets/uzm-ce-iso13485-uts-teknik-dosya-2026.pdf",
+        pdfSinter: "",
         specs: [
           { k: "PDF Kaynak Dosyası", v: "uzm-pmma-brosur-2026.pdf (Orijinal Broşür)" },
           { k: "Polimer Matris Yapısı", v: "Yüksek Çapraz Bağlı Endüstriyel PMMA" },
@@ -1251,7 +1251,7 @@
       return {
         pdfBrochure: "/assets/uzm-gutta-percha-brosur-2026.pdf",
         pdfSpec: "/assets/uzm-gutta-percha-brosur-2026.pdf",
-        pdfSinter: "/assets/uzm-ce-iso13485-uts-teknik-dosya-2026.pdf",
+        pdfSinter: "",
         specs: [
           { k: "PDF Kaynak Dosyası", v: "uzm-gutta-percha-brosur-2026.pdf & Gökhan Bey DOCX" },
           { k: "Uluslararası Standart", v: "ISO 6877 (Gutta Percha & Paper Points) · CE Sınıf IIa" },

@@ -198,7 +198,8 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 9px 16px;
+    min-height: 44px;
+    padding: 9px 18px;
     border-radius: 8px;
     background: var(--accent);
     color: #FFFFFF;
@@ -396,6 +397,7 @@
     align-items: center;
     justify-content: center;
     gap: 10px;
+    min-height: 44px;
     padding: 13px 24px;
     border-radius: 8px;
     background: var(--accent);
@@ -796,6 +798,27 @@
     color: #FFFFFF;
   }
 
+  .uzm-footer-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 14px;
+    margin-left: 6px;
+    border-radius: 6px;
+    background: rgba(37, 99, 235, 0.22);
+    border: 1px solid rgba(59, 130, 246, 0.45);
+    color: #FFFFFF;
+    font-weight: 600;
+    vertical-align: middle;
+  }
+
+  .uzm-footer-cta-btn:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #FFFFFF;
+  }
+
   .uzm-footer-bottom {
     padding-top: 24px;
     display: flex;
@@ -986,7 +1009,7 @@
         <a class="uzm-lang-pill is-active" href="/">TR</a>
         <a class="uzm-lang-pill" href="/en/index.html">EN</a>
       </div>
-      <a class="uzm-head-contact-btn" href="https://wa.me/905426460220" rel="noopener" target="_blank">+90 542 646 02 20</a>
+      <a aria-label="WhatsApp ile İletişime Geçin" class="uzm-head-contact-btn" href="https://wa.me/905426460220" rel="noopener" target="_blank">WhatsApp</a>
     </div>
 
     <div class="uzm-mobile-bar-right">
@@ -1024,7 +1047,7 @@
       <a href="/iletisim.html">İletişim</a>
     </div>
   </div>
-  <a class="uzm-btn-primary" href="https://wa.me/905426460220" rel="noopener" target="_blank">WhatsApp: +90 542 646 02 20</a>
+  <a aria-label="WhatsApp ile İletişime Geçin" class="uzm-btn-primary" href="https://wa.me/905426460220" rel="noopener" target="_blank">WhatsApp</a>
 </aside>
 
 <main>
@@ -1302,7 +1325,7 @@
     <div>
       <h4>Merkez İletişim &amp; Sipariş Hattı</h4>
       <ul class="uzm-footer-contact">
-        <li><strong>WhatsApp / Tel:</strong> <a href="tel:+905426460220">+90 542 646 02 20</a></li>
+        <li><strong>WhatsApp / Tel:</strong> <a aria-label="Bizi Arayın" class="uzm-footer-cta-btn" href="tel:+905426460220">Bizi Arayın</a></li>
         <li><strong>E-Mail:</strong> <a href="mailto:uzmandisdental@gmail.com">uzmandisdental@gmail.com</a></li>
         <li><strong>Adres:</strong> Dumlupınar Mah. 2. Sedef Sk. No: 13 A, 43020 Merkez / Kütahya</li>
         <li><strong>Çalışma Saatleri:</strong> Pazartesi – Cumartesi, 09:00 – 18:30</li>

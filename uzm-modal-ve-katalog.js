@@ -1227,7 +1227,7 @@
       return {
         pdfBrochure: "/assets/uzm-pmma-brosur-2026.pdf",
         pdfSpec: "/assets/uzm-pmma-brosur-2026.pdf",
-        pdfSinter: "/assets/uzm-ce-iso13485-uts-teknik-dosya-2026.pdf",
+        pdfSinter: "",
         specs: [
           { k: "PDF Kaynak Dosyası", v: "uzm-pmma-brosur-2026.pdf (Orijinal Broşür)" },
           { k: "Polimer Matris Yapısı", v: "Yüksek Çapraz Bağlı Endüstriyel PMMA" },
@@ -1251,7 +1251,7 @@
       return {
         pdfBrochure: "/assets/uzm-gutta-percha-brosur-2026.pdf",
         pdfSpec: "/assets/uzm-gutta-percha-brosur-2026.pdf",
-        pdfSinter: "/assets/uzm-ce-iso13485-uts-teknik-dosya-2026.pdf",
+        pdfSinter: "",
         specs: [
           { k: "PDF Kaynak Dosyası", v: "uzm-gutta-percha-brosur-2026.pdf & Gökhan Bey DOCX" },
           { k: "Uluslararası Standart", v: "ISO 6877 (Gutta Percha & Paper Points) · CE Sınıf IIa" },
@@ -2007,7 +2007,7 @@
 /* === FAZ-13: "WHATSAPP BILGI AL" + GOKHAN BEY DOGRULANMIS ADRES, TELEFON (+90 542 646 02 20) VE E-POSTA KILIDI === */
 (function() {
   var WA_BASE = "https://wa.me/905426460220";
-  var VERIFIED_ADDR = "Dumlupınar Mah. 2. Sedef Sk. Üstyıldız Sitesi H No:13 A, 43020 Merkez / Kütahya";
+  var VERIFIED_ADDR = "Dumlupınar Mah. 2. Sedef Sk. No: 13 A, 43020 Merkez / Kütahya";
   var VERIFIED_PHONE = "+90 542 646 02 20";
   var VERIFIED_MAIL = "uzmandisdental@gmail.com";
 
@@ -2437,7 +2437,7 @@
           '<div class="uzm-2col-kpi-grid">' +
             '<div class="uzm-2col-kpi-card"><small>WHATSAPP &amp; TELEFON</small><strong><a href="tel:+905426460220">+90 542 646 02 20</a></strong></div>' +
             '<div class="uzm-2col-kpi-card"><small>KURUMSAL E-POSTA</small><strong><a href="mailto:uzmandisdental@gmail.com">uzmandisdental@gmail.com</a></strong></div>' +
-            '<div class="uzm-2col-kpi-card"><small>MERKEZ ADRES (KÜTAHYA)</small><strong>Dumlupınar Mah. 2. Sedef Sk. Üstyıldız Sitesi H No:13 A, 43020 Merkez / Kütahya</strong></div>' +
+            '<div class="uzm-2col-kpi-card"><small>MERKEZ ADRES (KÜTAHYA)</small><strong>Dumlupınar Mah. 2. Sedef Sk. No: 13 A, 43020 Merkez / Kütahya</strong></div>' +
           '</div>' +
           '<div class="uzm-wa-cta-row">' +
             '<a href="' + waUrl + '" target="_blank" rel="noopener" class="uzm-wa-big-btn">💬 WhatsApp ile Bilgi Al (+90 542 646 02 20) &rarr;</a>' +
@@ -3223,7 +3223,7 @@
         },
         {
           q: "UZM Dental B2B numune, MOQ (Minimum Sipariş) ve Kütahya sevkiyat koşulları nasıldır?",
-          a: "Zirkonyum ve PMMA CAD/CAM blok numune taleplerinde minimum sipariş (MOQ) sınırı yoktur. Kütahya merkez depomuzdan (Dumlupınar Mah. 2. Sedef Sk. Üstyıldız Sitesi H No:13 A) saat 16:00'ya kadar onaylanan B2B siparişler aynı gün kargoya verilir (+90 542 646 02 20)."
+          a: "Zirkonyum ve PMMA CAD/CAM blok numune taleplerinde minimum sipariş (MOQ) sınırı yoktur. Kütahya merkez depomuzdan (Dumlupınar Mah. 2. Sedef Sk. No: 13 A) saat 16:00'ya kadar onaylanan B2B siparişler aynı gün kargoya verilir (+90 542 646 02 20)."
         }
       ]
     },

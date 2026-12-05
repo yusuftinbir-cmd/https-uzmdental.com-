@@ -1,2 +1,0 @@
-/* UZM Dental · SQL katalog sayfa sözlüğü (otomatik — uret_sql_katalog_1103.py; elle düzenlemeyin) */
-(function(E,D){for(var l in D){E[l]=E[l]||{};for(var k in D[l])E[l][k]=D[l][k];}})(window.UZM_I18N_EXTRA=window.UZM_I18N_EXTRA||{},{"en": {"sqc_7b4aa9dcb305": "17 QUESTIONS · ANSWERS", "sqt_7203ec20e2f5": "Frequently Asked Questions · UZM Dental"}, "ar": {"sqc_7b4aa9dcb305": "17 سؤالًا · إجابات", "sqt_7203ec20e2f5": "الأسئلة الشائعة · UZM Dental"}, "zh": {"sqc_7b4aa9dcb305": "17 QUESTIONS · ANSWERS", "sqt_7203ec20e2f5": "Frequently Asked Questions · UZM Dental"}});

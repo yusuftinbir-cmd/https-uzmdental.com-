@@ -1,0 +1,39 @@
+{
+  "durum": "TAMAMLANDI",
+  "eoff_on": "assets/cad/1.eoff",
+  "eoff_arka": "assets/cad/6.eoff",
+  "kalibrasyon_basamaklari_mm": [
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    3.0
+  ],
+  "g_kanal_formulu": "d_mm = round(G_float * 255.0) / 32.0",
+  "anterior_11": {
+    "dis_tipi": "anterior",
+    "vertex_sayisi": 11071,
+    "min_kalinlik_mm": 0.44,
+    "max_kalinlik_mm": 2.65,
+    "ort_kalinlik_mm": 1.206
+  },
+  "sintered_calibration_block": {
+    "dis_tipi": "block",
+    "vertex_sayisi": 38962,
+    "min_kalinlik_mm": 0.5,
+    "max_kalinlik_mm": 3.0,
+    "ort_kalinlik_mm": 1.942
+  },
+  "posterior_16": {
+    "dis_tipi": "posterior",
+    "vertex_sayisi": 12920,
+    "min_kalinlik_mm": 0.69,
+    "max_kalinlik_mm": 3.35,
+    "ort_kalinlik_mm": 1.936
+  },
+  "ciktilar": [
+    "assets/optik/pass_albedo_sss.png",
+    "assets/optik/pass_optical_map.png",
+    "assets/optik/pass_specular_glaze.png"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "mcpVersion": "2026-11",
+  "site": "https://uzmdental.com",
+  "name": "UZM Dental · CAD/CAM Zirkonyum, PMMA ve Endodonti B2B Kataloğu",
+  "languages": [
+    "tr",
+    "en"
+  ],
+  "endpoints": {
+    "home_tr": "https://uzmdental.com/",
+    "home_en": "https://uzmdental.com/en/index.html",
+    "zirconia": "https://uzmdental.com/zirkonya.html",
+    "pmma": "https://uzmdental.com/pmma.html",
+    "endodontics": "https://uzmdental.com/klinik-endodonti.html",
+    "llms": "https://uzmdental.com/llms.txt",
+    "sitemap": "https://uzmdental.com/sitemap.xml"
+  }
+}

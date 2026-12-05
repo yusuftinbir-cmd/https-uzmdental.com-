@@ -1,0 +1,19 @@
+{
+  "engine": "1. Yöntem: Apple Tekniği (Flow Video / 90 Kare .webp Dizisi + GSAP ScrollTrigger + Lenis Smooth Scroll + 3D Paralaks)",
+  "keyframes": [
+    "assets/flow_paket/keyframe_01_foton_zirkon_disk.png",
+    "assets/flow_paket/keyframe_02_mamelon_transilluminasyon.png",
+    "assets/flow_paket/keyframe_03_pismis_3lu_kron_studyo.png"
+  ],
+  "webp_sequence": {
+    "dir": "assets/flow_paket/frames",
+    "pattern": "frame_%04d.webp",
+    "count": 90
+  },
+  "mp4_stream": "assets/flow_paket/uzm_flow_studyo_scroll.mp4",
+  "forbidden_assets_removed": [
+    "uploads/products/products_6ae11*.jpg",
+    "assets/gercek_kron/kron_*.jpg",
+    "assets/optik/pass_albedo_sss.png"
+  ]
+}

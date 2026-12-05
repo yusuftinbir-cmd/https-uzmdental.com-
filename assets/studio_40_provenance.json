@@ -1,0 +1,66 @@
+{
+  "aciklama": "UZM Dental Studio_40 Orijinal Arşiv Kanıtı ve Hızlı Vitrin Optimizasyon Kaydı (1 Kas 2026)",
+  "studio_40_orijinal_arsiv_dokunulmaz": {},
+  "vitrin_optimize_gorseller": {
+    "zircrown-3d-multilayer-gradient-studio.jpg": {
+      "kaynak_arsiv": "assets/IMG_7263.jpg",
+      "kaynak_arsiv_sha256": "621ec0b849fa2569b1c5fbebb2c8c1067fc1390bc38aec8cbf1ba60d4fd71b22",
+      "onceki_vitrin_bytes": 1265098,
+      "onceki_vitrin_sha256": "621ec0b849fa2569b1c5fbebb2c8c1067fc1390bc38aec8cbf1ba60d4fd71b22",
+      "yeni_jpg_bytes": 59190,
+      "yeni_jpg_sha256": "335725248786804d27ad70a688f5b97c463166e8f34f9bf081165fd67e2e9bd0",
+      "yeni_webp_path": "/assets/zircrown-3d-multilayer-gradient-studio.webp",
+      "yeni_webp_bytes": 21698,
+      "yeni_webp_sha256": "a01a0cfc820986c0213a8c974cf5f22ab7d409470b771cff6225b95cac1843c8",
+      "boyut_px": [
+        1080,
+        810
+      ]
+    },
+    "zircrown-monolithic-glaze-finish.jpg": {
+      "kaynak_arsiv": "assets/IMG_7256.jpg",
+      "kaynak_arsiv_sha256": "b9850e7052439631fa73a29dfc89a65c1f38ba280cbc2b9ab06e2d54732ce236",
+      "onceki_vitrin_bytes": 1632916,
+      "onceki_vitrin_sha256": "b9850e7052439631fa73a29dfc89a65c1f38ba280cbc2b9ab06e2d54732ce236",
+      "yeni_jpg_bytes": 84691,
+      "yeni_jpg_sha256": "d63a62122118136d01d2423a9730cc1ee2bbee271c41665e7dbc7ccb065886f0",
+      "yeni_webp_path": "/assets/zircrown-monolithic-glaze-finish.webp",
+      "yeni_webp_bytes": 51174,
+      "yeni_webp_sha256": "baf574a55f4d6523066ad0e9c41f8369e9148fe8b36fcf794d64f62962739556",
+      "boyut_px": [
+        1080,
+        810
+      ]
+    },
+    "zircrown-incisal-translucency-backlit.jpg": {
+      "kaynak_arsiv": "assets/IMG_7246.jpg",
+      "kaynak_arsiv_sha256": "5e0008f9a43d15bf40b2e4de24c419c194aec4bd85864d11074af434453f63c0",
+      "onceki_vitrin_bytes": 3909207,
+      "onceki_vitrin_sha256": "5e0008f9a43d15bf40b2e4de24c419c194aec4bd85864d11074af434453f63c0",
+      "yeni_jpg_bytes": 83491,
+      "yeni_jpg_sha256": "fe9aaa90816556c301a64305f583fd53f2451146aef85fd2962867671fdc9d60",
+      "yeni_webp_path": "/assets/zircrown-incisal-translucency-backlit.webp",
+      "yeni_webp_bytes": 45556,
+      "yeni_webp_sha256": "22777f0f45d30c319bfff18770d0dfe2a9af72da61d59d76dec0d9d636af9de8",
+      "boyut_px": [
+        1080,
+        810
+      ]
+    },
+    "uzm-endo-niti-gutta-clinical-kit.jpg": {
+      "kaynak_arsiv": "assets/uzm-endo-niti-gutta-clinical-kit.jpg",
+      "kaynak_arsiv_sha256": "b1c62a77b4c10275f0b4cd47dd32449799838645463a15280a0f77f6e78032f2",
+      "onceki_vitrin_bytes": 275060,
+      "onceki_vitrin_sha256": "b1c62a77b4c10275f0b4cd47dd32449799838645463a15280a0f77f6e78032f2",
+      "yeni_jpg_bytes": 39757,
+      "yeni_jpg_sha256": "bb0d57f8114ddee24d785e1cd24d899e32cc9f7fb8356d6f2138c9cdd6ab065f",
+      "yeni_webp_path": "/assets/uzm-endo-niti-gutta-clinical-kit.webp",
+      "yeni_webp_bytes": 20514,
+      "yeni_webp_sha256": "94f7c1288c35bcbfb7773a6b9f81de712d8b74ef684201d2e93fb6acf9252d70",
+      "boyut_px": [
+        1080,
+        805
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="UZM Dental CAD/CAM X-Ray Radiopaque PMMA Disc">
+  <rect width="640" height="420" rx="18" fill="#FAF8F5"/>
+  <rect x="16" y="16" width="608" height="388" rx="14" fill="#FFFFFF" stroke="#E6E1D8"/>
+  <circle cx="230" cy="210" r="128" fill="#ECEAE4" stroke="#8C6D46" stroke-width="3"/>
+  <circle cx="230" cy="210" r="112" fill="#F5F3EE" stroke="#141413" stroke-width="1.2" stroke-dasharray="6 4"/>
+  <ellipse cx="230" cy="198" rx="88" ry="64" fill="#DCD8CE" stroke="#1E293B" stroke-width="2"/>
+  <text x="230" y="202" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="14" font-weight="700" fill="#141413">BaSO₄ RADYOOPAK</text>
+  <text x="230" y="224" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#57534E">Ø 98.5 mm · CBCT / X-Ray</text>
+  <rect x="392" y="76" width="204" height="268" rx="12" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="412" y="112" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#1E293B">CBCT &amp; TOMOGRAFİ ŞABLONU</text>
+  <text x="412" y="142" font-family="Inter, sans-serif" font-size="13" fill="#334155">• Radyoopak Baryum Sülfat</text>
+  <text x="412" y="170" font-family="Inter, sans-serif" font-size="13" fill="#334155">• CBCT Kesitlerinde Net Kontur</text>
+  <text x="412" y="198" font-family="Inter, sans-serif" font-size="13" fill="#334155">• 16 / 20 / 25 mm Kalınlık</text>
+  <text x="412" y="226" font-family="Inter, sans-serif" font-size="13" fill="#334155">• Sinterlemesiz 5-Eksen Kazıma</text>
+  <rect x="412" y="264" width="164" height="44" rx="8" fill="#141413"/>
+  <text x="494" y="291" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700" fill="#FAF8F5">ISO 20795-1 · CE 0197</text>
+</svg>

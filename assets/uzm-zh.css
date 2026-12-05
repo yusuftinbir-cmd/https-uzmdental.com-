@@ -1,0 +1,24 @@
+/* uzm-zh.css — yalniz /zh/ (zh-Hans) sayfalari: Noto Sans SC + Cince tipografi */
+html[lang^="zh"] body,
+html[lang^="zh"] body *:not(svg):not(svg *) {
+  font-family: 'Plus Jakarta Sans', 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif !important;
+  font-style: normal !important;
+}
+html[lang^="zh"] body { line-break: strict; text-align: start; }
+html[lang^="zh"] h1, html[lang^="zh"] h2, html[lang^="zh"] h3, html[lang^="zh"] h4,
+html[lang^="zh"] a, html[lang^="zh"] button, html[lang^="zh"] th, html[lang^="zh"] label,
+html[lang^="zh"] summary, html[lang^="zh"] figcaption {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+html[lang^="zh"] h1, html[lang^="zh"] h2, html[lang^="zh"] h3, html[lang^="zh"] h4 { letter-spacing: 0; line-height: 1.28; }
+html[lang^="zh"] p, html[lang^="zh"] li, html[lang^="zh"] td { line-height: 1.8; }
+html[lang^="zh"] .uzm-nb { white-space: nowrap; }
+/* akrostis: U · Z · M bas harfleri korunur, yaninda Cince karsilik */
+html[lang^="zh"] .uzm-acrostic-h1 { line-height: 1.14; letter-spacing: 0; }
+html[lang^="zh"] .uzm-acrostic-row { display: flex; align-items: baseline; }
+html[lang^="zh"] .uzm-acrostic-init { display: inline-block; min-width: 1.05em; }
+html[lang^="zh"] .uzm-acrostic-zh { margin-left: 0.18em; letter-spacing: 0.12em; font-weight: 500; }
+@media (max-width: 820px) {
+  html[lang^="zh"] table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+}

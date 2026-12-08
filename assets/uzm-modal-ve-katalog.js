@@ -1067,7 +1067,7 @@
   if (db["pmma-xray"]) {
     db["pmma-xray"].thicknessList = ["98 × 18 mm"];
     db["pmma-xray"].shadeList = ["A1 (Radyoopak)"];
-    db["pmma-xray"].lotTrace = "ÜTS Kayıtlı · CBCT / Radyografik Takip İçin Özel Radyoopak PMMA";
+    db["pmma-xray"].lotTrace = "CE · ISO 13485 · CBCT / Radyografik Takip İçin Özel Radyoopak PMMA";
   }
 
   // Render additional Gökhan Bey Endodonti cards into .uzm-endo-grid if only 3-4 cards exist!
